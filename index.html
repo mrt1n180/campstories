@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HolaCamp: Camp Capital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <nav class="topbar" aria-label="HolaCamp style header">
+      <div class="brand-lockup">
+        <img
+          class="brand-logo"
+          src="https://cdn.prod.website-files.com/676ed99126faba4ab3c791fe/67e3d635ca1996021cd5cf11_HolaCamp_logotipo_positivo.svg"
+          alt="HolaCamp logo"
+        >
+        <span class="brand-tag">CampStories, gamified</span>
+      </div>
+      <div class="topbar-links">
+        <span>Destinations</span>
+        <span>Experiences</span>
+        <span>Book your stay</span>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Marketing joke microsite</p>
+        <h1>HolaCamp: Camp Capital</h1>
+        <p class="hero-text">
+          Live your own little CampStories. Build a tiny HolaCamp-style campsite with tents, tiny
+          houses, and mobile homes, then see whether curated nature turns into glorious occupancy.
+        </p>
+        <div class="hero-pills">
+          <span>13+ destination energy</span>
+          <span>Nature meets comfort</span>
+          <span>Built for HTML publish</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="stat-tile">
+          <span>Cash</span>
+          <strong id="cashDisplay">€0</strong>
+        </div>
+        <div class="stat-tile">
+          <span>Guests</span>
+          <strong id="guestDisplay">0</strong>
+        </div>
+        <div class="stat-tile">
+          <span>Hype</span>
+          <strong id="hypeDisplay">0</strong>
+        </div>
+        <div class="stat-tile accent">
+          <span>Day</span>
+          <strong id="dayDisplay">1</strong>
+        </div>
+      </div>
+    </header>
+
+    <main class="game-layout">
+      <section class="board-panel">
+        <div class="panel-head">
+          <div>
+            <p class="panel-kicker">Campsite map</p>
+            <h2>Plot your tiny empire</h2>
+          </div>
+          <div class="legend">
+            <span><i class="swatch grass"></i> Open pitch</span>
+            <span><i class="swatch blocked"></i> Occupied</span>
+            <span><i class="swatch glow"></i> Hype zone</span>
+          </div>
+        </div>
+        <div class="board-wrap">
+          <div class="grid-frame">
+            <div id="grid" class="grid" aria-label="Campsite grid"></div>
+          </div>
+        </div>
+        <div class="board-footer">
+          <div class="selected-card" id="selectedCard">
+            <p class="selected-label">Selected build</p>
+            <h3 id="selectedName">Tent</h3>
+            <p id="selectedDescription">A cheerful budget classic for campers who think dew is a personality trait.</p>
+          </div>
+          <div class="controls">
+            <button id="rotateButton" class="secondary-button" type="button">Rotate Piece</button>
+            <button id="nextDayButton" class="primary-button" type="button">Next Day</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="sidebar">
+        <section class="build-panel">
+          <div class="panel-head compact">
+            <div>
+              <p class="panel-kicker">Build menu</p>
+              <h2>Accommodation units</h2>
+            </div>
+          </div>
+          <div id="buildButtons" class="build-buttons"></div>
+        </section>
+
+        <section class="info-panel">
+          <div class="mini-stat-row">
+            <div>
+              <span>Daily income</span>
+              <strong id="incomeDisplay">€0</strong>
+            </div>
+            <div>
+              <span>Occupancy</span>
+              <strong id="occupancyDisplay">0%</strong>
+            </div>
+          </div>
+          <div class="mini-stat-row">
+            <div>
+              <span>Capacity</span>
+              <strong id="capacityDisplay">0</strong>
+            </div>
+            <div>
+              <span>Diversity bonus</span>
+              <strong id="diversityDisplay">0</strong>
+            </div>
+          </div>
+          <div class="message-box">
+            <p class="panel-kicker">Camp gossip</p>
+            <p id="messageDisplay">Welcome to HolaCamp. Place your first accommodation and see if guests love curated camping.</p>
+          </div>
+          <div class="rules-box">
+            <p class="panel-kicker">How to play</p>
+            <ul>
+              <li>Select a unit and click on the grid to place it.</li>
+              <li>Rotate pieces to fit your layout.</li>
+              <li>Earn money each day based on happy, occupied beds.</li>
+              <li>Mix accommodation types for a marketing bonus.</li>
+            </ul>
+          </div>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
